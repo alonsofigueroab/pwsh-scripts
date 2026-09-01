@@ -84,7 +84,7 @@ Write-Log "ID Parcial de Clave Activa  : $($LicenseStatus.PartialProductKey)"
 Write-Log ""
 
 # --- NOTAS DEL TÉCNICO ---
-Write-Log "[+] OBSERVACIONES ADICIONALES"
+Write-Log "['+'] OBSERVACIONES ADICIONALES"
 $Notas = Read-Host "Ingrese observaciones manuales (o presione Enter para omitir)"
 if ($Notas) { Write-Log "Notas: $Notas" }
 Write-Log ""
